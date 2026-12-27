@@ -1,0 +1,16 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+*.egg-info/
+build/
+dist/
+
+# Local secrets and private inputs
+.env
+.env.*
+private/
+local_data/
